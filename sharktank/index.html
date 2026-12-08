@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shark Tank — Name Your Number · Balkon School</title>
+<meta name="description" content="Урок англійської на Shark Tank: мова пітчу, торгу й умовних речень. B2.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="fin" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18 C 9 17, 12 10, 13 3 C 16 9, 19 14, 21 18 Z" fill="#E8A33D"/><path d="M1 20.5c3 0 3-1.5 5.5-1.5S9.5 20.5 12 20.5 15 19 17.5 19s3 1.5 5.5 1.5" stroke="#5FB0BD" stroke-width="1.6" fill="none"/></svg>
+      Name your number <small>Shark Tank · урок англійської</small>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-view="lesson" class="on">Урок</button>
+      <button data-view="notes">Конспект</button>
+      <button data-view="cards">Словник</button>
+      <button data-view="keys">Ключі</button>
+      <button data-view="about">Про урок</button>
+    </nav>
+    <div class="sp"></div>
+    <span class="pill">Крок <b id="topStep">1</b> / <span id="topTotal">14</span></span>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Урок англійської для рівня B2 — на трьох справжніх пітчах із Shark Tank</p>
+      <h1>Name your number<span>$100,000 for 10%?</span></h1>
+      <p class="lede">Підприємці виходять до п'ятьох інвесторів і за дві хвилини називають свою ціну. Ви навчитеся розуміти, про що вони торгуються, і говорити так само: презентувати ідею, ставити умови й відмовляти англійською.</p>
+      <a class="btn green big" href="#lesson" id="startBtn">Почати урок</a>
+      <div class="facts"><span><b>15</b> кроків</span><span><b>7</b> фрагментів шоу</span><span>приблизно <b>90</b> хвилин</span></div>
+    </div>
+    <div class="lineup" aria-label="Три пітчі уроку">
+      <div class="lh">Сьогодні в акваріумі</div>
+      <div class="pcard" style="--c:var(--sd)"><img src="https://i.ytimg.com/vi/ae5MssJ8en4/hqdefault.jpg" alt="Scrub Daddy на Shark Tank" loading="lazy"><div><div class="nm">Scrub Daddy</div><div class="ask">$100,000 for 10%</div><div class="q">Губка з усмішкою. Угода чи ні?</div></div></div>
+      <div class="pcard" style="--c:var(--db)"><img src="https://i.ytimg.com/vi/um-iVXiXedc/hqdefault.jpg" alt="Doorbot на Shark Tank" loading="lazy"><div><div class="nm">Doorbot</div><div class="ask">$700,000 for 10%</div><div class="q">Дверний дзвінок з камерою. Угода чи ні?</div></div></div>
+      <div class="pcard" style="--c:var(--bo)"><img src="https://i.ytimg.com/vi/RlALuStBplY/hqdefault.jpg" alt="Bombas на Shark Tank" loading="lazy"><div><div class="nm">Bombas</div><div class="ask">$200,000 for 5%</div><div class="q">Шкарпетки з місією. Угода чи ні?</div></div></div>
+    </div>
+  </div>
+  <div class="waterline" aria-hidden="true">
+    <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 46 C 160 30, 320 62, 480 46 S 800 30, 960 46 S 1280 62, 1440 46 L1440 90 L0 90 Z" fill="#EEF3F2"/><path d="M0 46 C 160 30, 320 62, 480 46 S 800 30, 960 46 S 1280 62, 1440 46" stroke="#5FB0BD" stroke-width="1.5" fill="none" opacity=".7"/></svg>
+    <svg class="finswim" viewBox="0 0 64 48"><path d="M6 46 C 22 44, 32 26, 34 4 C 42 20, 52 34, 60 46 Z" fill="#0C2B3E"/></svg>
+  </div>
+</section>
+
+<main class="wrap">
+  <!-- ===================== LESSON ===================== -->
+  <section class="view on" id="v-lesson">
+    <div id="lesson" class="anchor"></div>
+    <div class="rail" id="rail" aria-label="Кроки уроку"></div>
+
+    <div class="stephead">
+      <div class="bignum" id="bigNum" aria-hidden="true">1</div>
+      <div>
+        <span class="kicker" id="stepKicker"></span>
+        <h2 id="stepTitle"></h2>
+      </div>
+      <div class="nb"><button class="btn sm ghost" id="prevTop">←</button><button class="btn sm" id="nextTop">Далі →</button></div>
+    </div>
+
+    <div class="how" id="how"></div>
+
+    <div class="grid">
+      <div class="left">
+        <div class="sticky">
+          <div class="screen" id="screen">
+            <div id="yt"></div>
+            <div class="overlay" id="overlay">
+              <span class="kicker">Пауза</span>
+              <p id="ovText"></p>
+              <div class="bts"><button class="btn sm green" id="ovGo">Продовжити ▶</button></div>
+            </div>
+          </div>
+          <div class="clipbar" id="clipbar"></div>
+          <div class="words" id="words"></div>
+          <div class="lefttext" id="leftText"></div>
+        </div>
+      </div>
+      <div class="right" id="tasks"></div>
+    </div>
+
+    <div class="stepfoot">
+      <button class="btn ghost" id="prevBot">← Назад</button>
+      <span class="sp"></span>
+      <button class="btn green" id="nextBot">Готово, далі →</button>
+    </div>
+  </section>
+
+  <!-- ===================== NOTES ===================== -->
+  <section class="view" id="v-notes">
+    <div class="pagehead"><span class="kicker">Конспект</span><h2>Усе з уроку — в одному місці</h2></div>
+    <article class="note">
+      <span class="kicker">Пітч</span>
+      <h3>How a pitch works</h3>
+      <div class="anat">
+        <div><b>1 · Who</b>Хто ви і чому вам вірити</div>
+        <div><b>2 · The ask</b>Скільки грошей і яку частку</div>
+        <div><b>3 · Problem</b>Що не так зараз</div>
+        <div><b>4 · Solution</b>Рішення + демо</div>
+        <div><b>5 · Proof</b>Цифри: продажі, клієнти, маржа</div>
+        <div><b>6 · Vision</b>Куди це росте</div>
+      </div>
+      <h4>Формула прохання</h4>
+      <div class="formula">I'm seeking <i>$100,000</i> in exchange for <i>10%</i> equity in <i>my company</i>.</div>
+      <h4>Оцінка компанії</h4>
+      <div class="formula">valuation = <i>ask</i> ÷ <i>equity</i> · $100,000 ÷ 10% = $1,000,000</div>
+      <h4>Цифри вголос</h4>
+      <table>
+        <tr><th>Пишемо</th><th>Кажемо</th><th>Пастка</th></tr>
+        <tr><td>$700,000</td><td>seven hundred thousand dollars</td><td><span class="x">hundreds thousand</span> — після числа без -s</td></tr>
+        <tr><td>$1.5M</td><td>one point five million · a million and a half</td><td>крапка — <i>point</i>, не «кома»</td></tr>
+        <tr><td>$1.14M</td><td>one point one four million</td><td>після <i>point</i> — по одній цифрі</td></tr>
+        <tr><td>17.5%</td><td>seventeen and a half percent</td><td><span class="x">percents</span> — без множини</td></tr>
+        <tr><td>$2.80</td><td>two dollars eighty · two eighty</td><td>cents можна опустити</td></tr>
+      </table>
+    </article>
+    <article class="note gl" id="n-shark"></article>
+    <article class="note gl" id="n-struct"></article>
+    <article class="note gl" id="n-grammar"></article>
+    <article class="note gl" id="n-conditions"></article>
+    <article class="note gl" id="n-ring"></article>
+    <article class="note">
+      <span class="kicker">Формулювання</span>
+      <h3>Saying no — and pushing back</h3>
+      <div class="formula">compliment → concern → reason → <i>for that reason, I'm out</i></div>
+      <table>
+        <tr><th>Що робимо</th><th>Як звучить</th></tr>
+        <tr><td>Відмовити</td><td>Great job today, but… · I just don't see… · It's just not for me. · For those reasons, I'm out.</td></tr>
+        <tr><td>Визнати закид</td><td>That's a fair point. Let me address that. · I hear you, but…</td></tr>
+        <tr><td>Не погодитися</td><td>With respect, … · Actually, … · Not for long.</td></tr>
+        <tr><td>Відхилити пропозицію</td><td>I appreciate the offer, but… · We're going to respectfully decline.</td></tr>
+      </table>
+      <h4>Ходи переговорів</h4>
+      <div class="moves">
+        <div><b>Anchor</b>перша цифра<br><i>"$200,000 for 5%."</i></div>
+        <div><b>Reality check</b>«так не буває»<br><i>"That valuation is ludicrous."</i></div>
+        <div><b>Walk away</b>вихід<br><i>"For those reasons, I'm out."</i></div>
+        <div><b>Concession</b>поступка<br><i>"We'd go down to 10%."</i></div>
+        <div><b>Counteroffer</b>зустрічна пропозиція<br><i>"How about 15%?"</i></div>
+        <div><b>Sweetener</b>бонус<br><i>"…and I'll finance the inventory."</i></div>
+        <div><b>Meet in the middle</b>компроміс<br><i>"Let's call it 17.5."</i></div>
+        <div><b>Deadline pressure</b>тиск часом<br><i>"I need an answer now."</i></div>
+      </div>
+    </article>
+    <article class="note"><span class="kicker">Лексика</span><h3>Money talk</h3><div class="car" id="carA"></div></article>
+    <article class="note"><span class="kicker">Лексика</span><h3>Words from the clips</h3><div class="car" id="carB"></div></article>
+    <article class="note"><span class="kicker">Шпаргалка</span><h3>Phrase bank</h3><div class="bank" id="bank"></div></article>
+  </section>
+
+  <section class="view" id="v-cards">
+    <div class="pagehead"><span class="kicker">Словник уроку</span><h2>Слова з акваріума</h2></div>
+    <div id="vt"></div>
+  </section>
+
+  <section class="view keys" id="v-keys">
+    <div class="pagehead"><span class="kicker">Ключі</span><h2>Відповіді до всіх кроків</h2></div>
+    <div id="keys"></div>
+  </section>
+
+  <section class="view" id="v-about">
+    <div class="note about">
+      <span class="kicker">Про урок</span>
+      <h3>Name your number</h3>
+      <p>Урок для рівня <b>B2</b> (B1+ впорається з субтитрами, C1 знайде нюанси в торгу). У фокусі — лексика грошей і переговорів, готові формулювання для пітчу і торгу, а також умовні речення як інструмент торгу: від <i>If you…, I'll…</i> до <i>If they had invested, they would be…</i></p>
+      <h4 class="sub">Як проходити</h4>
+      <p>15 кроків по черзі. На кожному кроці зліва — відео або пояснення, справа — завдання. Над завданнями — блок «Що робимо». Кожне завдання позначене: <b>до перегляду</b>, <b>під час</b> або <b>після</b>. У кроках 6, 10 і 12 відео саме зупиниться в момент рішення. Кнопка «Перевірити» є в кожному завданні: у закритих — показує правильні відповіді поруч із вашими, у відкритих — розбирає структуру і типові помилки (зміст автоматика не оцінює, тому поруч завжди є приклад). Усі відповіді зберігаються в цьому браузері.</p>
+      <h4 class="sub">Субтитри</h4>
+      <p>Англійські субтитри — кнопка <b>CC</b> у плеєрі. Це автоматичні субтитри YouTube, у них трапляються помилки в іменах і цифрах. Цифри для завдань звірені вручну.</p>
+      <h4 class="sub">Фрагменти й права</h4>
+      <p>Фрагменти — офіційні відео з YouTube-каналів <b>Shark Tank Global</b> і <b>Sony Pictures Television</b>, вбудовані через плеєр YouTube; урок показує лише потрібні відрізки. Усі права на шоу <i>Shark Tank</i> належать правовласникам. Матеріал використано з навчальною метою.</p>
+      <ul id="srcList" style="font-family:var(--mono);font-size:13px"></ul>
+      <h4 class="sub">Що сталося після шоу</h4>
+      <p>Факти — за відкритими джерелами: ABC News і Reuters (Ring і Amazon, 2018), Entrepreneur (Bombas), Business Insider та інші (Scrub Daddy). Наведено дані, доступні на листопад 2026.</p>
+      <p style="margin-top:22px" class="kicker">Balkon School · @balkonschool</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Balkon School · Shark Tank: Name your number · Фрагменти: Shark Tank US (ABC), офіційні канали YouTube</div></footer>
+
+<script src="data.js"></script>
+<script src="steps.js"></script>
+<script src="app.js"></script>
+<script src="vocab.js"></script>
+<script src="https://www.youtube.com/iframe_api" async></script>
+</body>
+</html>
